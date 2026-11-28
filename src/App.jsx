@@ -24,9 +24,9 @@ function App() {
         <p>{count}</p>
         <button onClick={decrement}>-</button>
       </div>
-      <button onClick={reset} className="reset">
+      {count > 0 && <button onClick={reset} className="reset">
         🗘
-      </button>
+      </button>}
     </div>
   );
 }

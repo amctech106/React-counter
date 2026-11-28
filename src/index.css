@@ -13,11 +13,11 @@ body {
   border-radius: 15px;
   gap: 5px;
   width: 25%;
-  height: 50vh;
+  height: auto;
   color: white;
   background-color: #fff5d3;
   box-shadow: 0px 0px 5px 0.3px #ffff;
-  padding: 80px;
+  padding: 0px 40px 30px 40px;
 }
 
 .heading {
@@ -34,12 +34,12 @@ body {
 }
 
 button {
-  padding: 0px 35px;
+  padding: 0% 15%;
   border-radius: 10%;
   border: none;
   background-color: #039c64;
   color: white;
-  font-size: 2rem;
+  font-size: 1.7rem;
   cursor: pointer;
   text-align: center;
   justify-content: center;
@@ -47,7 +47,7 @@ button {
 }
 
 .reset {
- padding: 6px 35px;
+ padding: 1% 10%;
   border-radius: 10%;
   border: none;
   background-color: #039c64;
