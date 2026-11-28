@@ -13,6 +13,7 @@ function App() {
 
   function reset() {
     setCount(0);
+  
   }
 
   return (
