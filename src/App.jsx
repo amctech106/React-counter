@@ -18,7 +18,7 @@ function App() {
 
   return (
     <div className="main">
-      <h1 className="heading">Counter</h1>
+      <h1 className="heading">Tasbih Counter</h1>
       <div className="contant">
         <button onClick={increment}>+</button>
         <p>{count}</p>
